@@ -1,0 +1,168 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" >
+    <title>Q3Drill2</title>
+    <style>
+        body {
+            background-image: url(https://i.pinimg.com/736x/bc/59/f7/bc59f7bf36013bda17195091e237bae1.jpg);
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .main-thingy {
+            background-color: #e0e4e5;
+            border: 2px dashed #646363;
+            border-radius: 30px;
+            padding: 40px;
+            max-width: 500px;
+            width: 112%; 
+            text-align: center;
+            min-height: 600px; 
+        }
+
+        #Title1 {
+            background-color: #aed1ed;
+            border: 2px dashed #7d7c7c;
+            border-radius: 50px;
+            padding: 10px 40px;
+            color: #333 !important;
+            display: inline-block;
+            font-family: serif;
+            margin-bottom: 20px;
+        }
+
+        .instruction {
+            color: #444;
+            font-family: monospace;
+            margin: 20px 0;
+            font-size: 1.1rem;
+        }
+
+        
+        label {
+            font-family: monospace;
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+
+        .btn-info {
+            background-color: #ffe45f !important;
+            border: 3px solid #333 !important;
+            border-radius: 25px !important;
+            color: #333 !important;
+            padding: 10px 20px !important;
+            font-weight: bold;
+            font-family: monospace;
+            margin: 5px;
+            width: 48%; 
+        }
+
+        #answer {
+            background-color: #ffffff;
+            color: rgb(254, 233, 97) !important;
+            font-size: 2.5rem;
+            font-family: sans-serif;
+            padding: 10px 30px;
+            border-radius: 5px;
+            margin-top: 22px;
+            display: inline-block;
+            min-width: 154px;
+            word-wrap: break-word;
+        }
+    </style>
+
+
+
+
+
+</head>
+
+<body>
+    <div class="main-thingy">
+        <h1 id="Title1"></h1>
+        
+        <p class="instruction" id="instruct"></p>
+
+        <label for="num1">First Number:</label>
+        <input type="number" id="num1" class="form-control text-center" placeholder="Type here...">
+        
+        <label for="num2">Second Number:</label>
+        <input type="number" id="num2" class="form-control text-center" placeholder="Type here...">
+
+
+        <br>
+
+        <div class="text-center">
+
+               <button type="button" class="btn btn-info" onclick="add()">Add</button>
+              <button type="button" class="btn btn-info" onclick="subtract()">Subtract</button>
+              <button type="button" class="btn btn-info" onclick="multiply()">Multiply</button>
+              <button type="button" class="btn btn-info" onclick="divide()">Divide</button>  
+            
+         <br>
+            <p id="answer">x</p> 
+            
+
+
+
+
+        </div>
+    </div>
+
+
+
+
+    <script>
+        
+        var h = "Basic Calculator Ver 2.0";
+            document.getElementById('Title1').innerHTML = h;
+                document.getElementById('instruct').innerHTML = "Enter your numbers and choose an operation";
+
+        function add() {
+            var n1 = document.getElementById('num1').value;   //to get the value
+            var n2 = document.getElementById('num2').value;
+            var result = Number(n1) + Number(n2);
+            document.getElementById('answer').innerHTML = result;
+        }
+
+         function subtract() {
+            var n1 = document.getElementById('num1').value;
+            var n2 = document.getElementById('num2').value;
+            var result = Number(n1) - Number(n2);
+            document.getElementById('answer').innerHTML = result;
+
+        }
+
+          function multiply() {
+            var n1 = document.getElementById('num1').value;
+            var n2 = document.getElementById('num2').value;
+            var result = Number(n1) * Number(n2);
+            document.getElementById('answer').innerHTML = result; 
+        }
+           function divide() {
+            var n1 = document.getElementById('num1').value;
+            var n2 = document.getElementById('num2').value;
+            var result = Number(n1) / Number(n2);
+            document.getElementById('answer').innerHTML = result;
+
+
+
+
+
+
+
+
+
+        }
+    </script>
+</body>
+</html>
